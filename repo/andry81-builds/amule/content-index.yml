@@ -3,7 +3,7 @@
 
 content-index:
 
-  timestamp: '2026-11-28T06:23:25Z'
+  timestamp: '2026-11-30T06:18:41Z'
 
   entries:
 
@@ -15,26 +15,26 @@ content-index:
 
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|all&query=count&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
-              md5-hash: 2e83df787be385d9ff1622f6bb43fe4a
-              timestamp: '2026-11-28T06:23:20Z'
+              md5-hash: b009f011a0edd3302fb22e509212328d
+              timestamp: '2026-11-30T06:18:36Z'
               size: 2482
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/views/latest.json?raw=True
-              md5-hash: 18bef898fbdecfb21284304a23e19a69
-              timestamp: '2026-11-28T06:23:21Z'
+              md5-hash: 00b9e877db6b9697254a62fc20156668
+              timestamp: '2026-11-30T06:18:37Z'
               size: 1239
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|unq&query=uniques&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
-              md5-hash: 3d39d9f793795b9faa183802ecd1a552
-              timestamp: '2026-11-28T06:23:21Z'
+              md5-hash: 6d1c8daf93cf740973192b316343e92b
+              timestamp: '2026-11-30T06:18:37Z'
               size: 2482
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/views/latest.json?raw=True
-              md5-hash: 18bef898fbdecfb21284304a23e19a69
-              timestamp: '2026-11-28T06:23:22Z'
+              md5-hash: 00b9e877db6b9697254a62fc20156668
+              timestamp: '2026-11-30T06:18:38Z'
               size: 1239
 
         - dir: repo/andry81-builds/amule/badges/traffic/clones
@@ -43,25 +43,25 @@ content-index:
 
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|all&query=count&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
-              md5-hash: f74283dd9f56e0647758e52d64c27f97
-              timestamp: '2026-11-28T06:23:23Z'
+              md5-hash: 8e8a2b2e44930be31fd0e230f8e2e45b
+              timestamp: '2026-11-30T06:18:39Z'
               size: 2487
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/clones/latest.json?raw=True
-              md5-hash: 77c55a6a22107447f9eab9a84bc4cef1
-              timestamp: '2026-11-28T06:23:24Z'
+              md5-hash: c70a0f5bd2e7ed9b63432de1eac4cd6a
+              timestamp: '2026-11-30T06:18:40Z'
               size: 1239
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|unq&query=uniques&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
-              md5-hash: e83196d26e4b9cd890047f0a3f642b1d
-              timestamp: '2026-11-28T06:23:24Z'
+              md5-hash: 2aa9685c39677a9cbaec115f3b4d2010
+              timestamp: '2026-11-30T06:18:41Z'
               size: 2490
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/clones/latest.json?raw=True
-              md5-hash: 77c55a6a22107447f9eab9a84bc4cef1
-              timestamp: '2026-11-28T06:23:25Z'
+              md5-hash: c70a0f5bd2e7ed9b63432de1eac4cd6a
+              timestamp: '2026-11-30T06:18:41Z'
               size: 1239
 
