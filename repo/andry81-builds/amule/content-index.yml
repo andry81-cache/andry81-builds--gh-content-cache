@@ -3,7 +3,7 @@
 
 content-index:
 
-  timestamp: '2026-12-07T06:20:28Z'
+  timestamp: '2026-12-08T09:53:57Z'
 
   entries:
 
@@ -15,26 +15,26 @@ content-index:
 
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|all&query=count&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
-              md5-hash: aeb8801d2d0b4d44852e84aad7624a67
-              timestamp: '2026-12-07T06:20:22Z'
+              md5-hash: c716c4438dd42a2a1dea9ffbd66c4ab7
+              timestamp: '2026-12-08T09:53:53Z'
               size: 2482
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/views/latest.json?raw=True
               md5-hash: 0c82b78989aa7eb3dfc76e6faf050b5f
-              timestamp: '2026-12-07T06:20:23Z'
+              timestamp: '2026-12-08T09:53:54Z'
               size: 1239
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|unq&query=uniques&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
-              md5-hash: 843a0752e3ec0a6e51b181c5c49733a8
-              timestamp: '2026-12-07T06:20:24Z'
+              md5-hash: 81e755da36e0855b71bfc8075384ebd2
+              timestamp: '2026-12-08T09:53:54Z'
               size: 2482
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/views/latest.json?raw=True
               md5-hash: 0c82b78989aa7eb3dfc76e6faf050b5f
-              timestamp: '2026-12-07T06:20:25Z'
+              timestamp: '2026-12-08T09:53:55Z'
               size: 1239
 
         - dir: repo/andry81-builds/amule/badges/traffic/clones
@@ -43,25 +43,25 @@ content-index:
 
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|all&query=count&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
-              md5-hash: 5e56b03463a210a0623642aa7072df0a
-              timestamp: '2026-12-07T06:20:25Z'
+              md5-hash: a807fdf5a4275c2dc8aec7dc017f560a
+              timestamp: '2026-12-08T09:53:56Z'
               size: 2487
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/clones/latest.json?raw=True
-              md5-hash: 00b9e877db6b9697254a62fc20156668
-              timestamp: '2026-12-07T06:20:26Z'
+              md5-hash: 0c82b78989aa7eb3dfc76e6faf050b5f
+              timestamp: '2026-12-08T09:53:56Z'
               size: 1239
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|unq&query=uniques&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
-              md5-hash: 05218e7c89b13af7fd6ebb603f2b180d
-              timestamp: '2026-12-07T06:20:27Z'
+              md5-hash: 45fb9d98b7b08772d002e6be27a1e977
+              timestamp: '2026-12-08T09:53:57Z'
               size: 2490
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/amule--gh-stats/raw/master/traffic/clones/latest.json?raw=True
-              md5-hash: 00b9e877db6b9697254a62fc20156668
-              timestamp: '2026-12-07T06:20:28Z'
+              md5-hash: 0c82b78989aa7eb3dfc76e6faf050b5f
+              timestamp: '2026-12-08T09:53:57Z'
               size: 1239
 
